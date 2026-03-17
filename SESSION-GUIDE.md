@@ -115,15 +115,123 @@ This tests whether they think about the backend layer. A strong candidate will a
 
 ---
 
-### Part B — Test Case Design (20 min)
+### Part B — Test Case Design Evaluation
 
-Now shift from the live app to a hypothetical scenario. Use **Scenario 2 from the interview plan** since it directly relates to the app they just tested:
+The candidate chose **Option A (Property Search)** or **Option B (Add Property Form)** in the email exercise. Here's how to evaluate their test cases.
 
-> *"You just explored our Add Property form. Imagine we're about to release a new version of that form with these fields: title (required), price (number), address, city, rooms (1-99), status (dropdown), description, and image upload. Write the test cases you would create for this form."*
+---
 
-**Bonus:** If the candidate found BUG #20 (negative price) or BUG #21 (no room boundaries) during Part A, they should naturally include those scenarios in their test cases. This shows they learn from testing and apply findings.
+#### If they chose Option A — Property Search
 
-See the interview plan for the full scoring rubric for Part B.
+The search bar searches properties by title, address, city, or reference number. A good candidate writes test cases across these categories:
+
+| Category | Test cases they should mention | Points |
+|----------|-------------------------------|--------|
+| **Happy path** | Type "Brussels" → table shows matching properties | Basic |
+| **Empty state** | Type "xyznonexistent" → "No results found" message | Basic |
+| **Search by different fields** | Search by title, by city, by reference (OMN-001), by address | Basic |
+| **Debounce** | Type fast → only 1 API call after pause (not per keystroke) | Good |
+| **Minimum input** | Type 1 character → does it search or wait for 2-3? | Good |
+| **Special characters** | Search for `O'Brien` or `[bracket]` or `<script>` | Good |
+| **Very long input** | Paste 500 characters → no crash, no layout break | Good |
+| **Case sensitivity** | "BRUSSELS" vs "brussels" vs "Brussels" → same results | Good |
+| **Loading state** | While API is loading → spinner or indicator shown | Good |
+| **API error** | Backend returns 500 → error message, not blank screen | Strong |
+| **Multiple rapid searches** | Type "Bru", wait, type "Ant" → shows Antwerp, not Brussels | Strong |
+| **Clear search** | Clear input → results reset to all properties | Strong |
+| **Search + filters combined** | Search "Brussels" + filter "Active" → both applied correctly | Strong |
+| **Search + pagination** | Search reduces to 3 results → pagination updates correctly | Strong |
+| **Search + sort** | Search "apartment" + sort by price → both work together | Strong |
+| **Whitespace handling** | Search "  Brussels  " (with spaces) → still works | Expert |
+| **URL state** | Search → refresh page → search term preserved? | Expert |
+| **Responsive** | Search on mobile (320px) → input doesn't overflow | Expert |
+| **Accessibility** | Search input has label, results are announced to screen reader | Expert |
+| **Performance** | Search with 1000+ results → no freeze, pagination works | Expert |
+
+**Scoring:**
+
+| Test cases count & quality | Score |
+|---------------------------|-------|
+| 15+ including edge cases, API, a11y, combined scenarios | 5 — Excellent |
+| 10-14 including some edge cases and error handling | 4 — Good |
+| 6-9 mostly happy path + some validation | 3 — Average |
+| 3-5 only happy path | 2 — Weak |
+| 1-2 or very vague | 1 — Poor |
+
+**Bonus signs of a strong candidate:**
+- Groups test cases by category (functional, edge case, UX, a11y)
+- Specifies expected behavior for each case, not just "test search"
+- Mentions testing search in combination with OTHER features (filters, sort, pagination)
+- References bugs they found in Part A (e.g., "test that debounce works" if they found BUG #2)
+
+---
+
+#### If they chose Option B — Add Property Form
+
+The form creates a property with: title (required), price (number), address, city, rooms, property type, status, purpose, description, image URL. A good candidate writes test cases across these categories:
+
+| Category | Test cases they should mention | Points |
+|----------|-------------------------------|--------|
+| **Happy path** | Fill all fields correctly → submit → property created | Basic |
+| **Required fields** | Submit empty form → error on title (required) | Basic |
+| **Price validation** | Price = "abc" → error; Price = 100000 → accepted | Basic |
+| **Negative price** | Price = -1 → should be rejected | Good |
+| **Zero price** | Price = 0 → accepted? Or "Price on request"? | Good |
+| **Boundary: rooms** | Rooms = 0, 1, 99, 100 → validate min/max | Good |
+| **Very long title** | Title with 500 characters → truncated or error? | Good |
+| **Special characters in fields** | Title with `"quotes"`, `<html>`, `O'Brien` → handled safely | Good |
+| **Dropdown defaults** | Property type, status, purpose → have default values? | Good |
+| **All dropdown options** | Each dropdown option can be selected and saved | Good |
+| **Double-click submit** | Click Save twice quickly → creates 1 property, not 2 | Strong |
+| **Save button state** | While saving → button shows loading / is disabled | Strong |
+| **Network error** | Submit with no internet → error message, form data preserved | Strong |
+| **Navigate away** | Fill form half-way → click Back → warning prompt? Data lost? | Strong |
+| **Edit mode** | Edit existing property → fields pre-filled correctly → save updates (not creates) | Strong |
+| **Success feedback** | After save → toast/notification + redirect to list | Strong |
+| **Cancel button** | Click Cancel → returns to list, no property created | Strong |
+| **Form reset** | After successful save → create another → form is empty | Strong |
+| **i18n** | Switch language → all labels, placeholders, errors translate | Expert |
+| **Accessibility** | Tab through all fields, labels linked to inputs, errors announced | Expert |
+| **Responsive** | Form on mobile → fields stack, submit button reachable | Expert |
+| **Image URL validation** | Invalid URL → error? Valid URL → preview shown? | Expert |
+| **XSS prevention** | Title = `<script>alert(1)</script>` → rendered as text, not executed | Expert |
+| **Large number** | Price = 99999999999 → accepted or capped? | Expert |
+
+**Scoring:**
+
+| Test cases count & quality | Score |
+|---------------------------|-------|
+| 15+ including validation, edge cases, a11y, error handling | 5 — Excellent |
+| 10-14 including some edge cases and validation boundaries | 4 — Good |
+| 6-9 mostly happy path + required field validation | 3 — Average |
+| 3-5 only happy path | 2 — Weak |
+| 1-2 or very vague | 1 — Poor |
+
+**Bonus signs of a strong candidate:**
+- Mentions boundary value analysis (min, max, min-1, max+1)
+- Tests interactions between fields (e.g., "if type = Land, rooms should be 0 or disabled")
+- References bugs they found in Part A (e.g., "verify negative price is rejected" if they found BUG #20)
+- Thinks about what happens AFTER submit (redirect, list updated, data correct)
+- Considers both client-side and server-side validation
+
+---
+
+#### Part B — Follow-up question
+
+After reviewing their test cases, ask:
+
+> *"If you only had time to run 5 of these test cases before a release, which 5 would you pick and why?"*
+
+**What to evaluate:**
+
+| Good answer | Red flag |
+|-------------|----------|
+| Picks a mix: happy path + 1-2 critical validations + 1 edge case + 1 error scenario | Only picks happy path tests |
+| Explains risk: "negative price could corrupt data" or "double-click creates duplicates for real users" | Can't explain why they chose those 5 |
+| Prioritizes by user impact: "required field validation affects every user" | Prioritizes by what's easiest to test |
+| Mentions: "I'd automate these 5 so they run on every deploy" | No mention of automation potential |
+
+**Part B score:** ___ / 5
 
 ---
 
