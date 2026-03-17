@@ -1,0 +1,123 @@
+{
+  "app": {
+    "name": "Omnicasa",
+    "tagline": "Système de Gestion Immobilière"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "properties": "Propriétés",
+    "contacts": "Contacts",
+    "tasks": "Tâches",
+    "settings": "Paramètres"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "totalProperties": "Total Propriétés",
+    "forSale": "À Vendre",
+    "forRent": "À Louer",
+    "recentlySold": "Récemment Vendu",
+    "quickActions": "Actions Rapides",
+    "addProperty": "Ajouter une Propriété",
+    "viewAll": "Voir Toutes les Propriétés",
+    "recentProperties": "Propriétés Récentes"
+  },
+  "property": {
+    "title": "Propriétés",
+    "addNew": "Ajouter une Propriété",
+    "editProperty": "Modifier la Propriété",
+    "propertyDetails": "Détails de la Propriété",
+    "backToList": "Retour à la liste",
+    "search": "Rechercher des propriétés...",
+    "noResults": "Aucune propriété trouvée",
+    "reference": "Référence",
+    "propertyTitle": "Titre",
+    "price": "Prix",
+    "priceOnRequest": "Prix sur demande",
+    "city": "Ville",
+    "address": "Adresse",
+    "postalCode": "Code Postal",
+    "rooms": "Pièces",
+    "bedrooms": "Chambres",
+    "bathrooms": "Salles de bain",
+    "area": "Surface",
+    "landArea": "Surface Terrain",
+    "yearBuilt": "Année de Construction",
+    "epcScore": "Score PEB",
+    "agent": "Agent",
+    "createdAt": "Créé le",
+    "updatedAt": "Mis à jour le",
+    "description": "Description",
+    "imageUrl": "URL de l'image",
+    "type": "Type",
+    "status": {
+      "label": "Statut",
+      "active": "Actif",
+      "option": "Option",
+      "rented": "Loué",
+      "withdrawn": "Retiré"
+    },
+    "purpose": {
+      "label": "Objectif",
+      "sale": "À Vendre",
+      "rent": "À Louer"
+    },
+    "propertyType": {
+      "label": "Type de Propriété",
+      "house": "Maison",
+      "apartment": "Appartement",
+      "land": "Terrain",
+      "commercial": "Commercial",
+      "garage": "Garage"
+    },
+    "filters": {
+      "allStatuses": "Tous les Statuts",
+      "allTypes": "Tous les Types",
+      "allPurposes": "Tous les Objectifs",
+      "priceMin": "Prix Min",
+      "priceMax": "Prix Max",
+      "activeFilters": "Filtres Actifs"
+    },
+    "actions": {
+      "view": "Voir",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "save": "Enregistrer la Propriété",
+      "cancel": "Annuler",
+      "saving": "Enregistrement..."
+    },
+    "delete": {
+      "title": "Supprimer la Propriété",
+      "message": "Êtes-vous sûr de vouloir supprimer \"{{title}}\" ? Cette action est irréversible.",
+      "confirm": "Supprimer",
+      "cancel": "Annuler"
+    },
+    "form": {
+      "createTitle": "Créer une Nouvelle Propriété",
+      "editTitle": "Modifier la Propriété",
+      "requiredField": "Ce champ est obligatoire",
+      "invalidPrice": "Le prix doit être un nombre valide",
+      "saveError": "Échec de l'enregistrement de la propriété",
+      "deleteSuccess": "Propriété supprimée avec succès"
+    },
+    "pagination": {
+      "showing": "Affichage {{from}}-{{to}} sur {{total}}",
+      "previous": "Précédent",
+      "next": "Suivant",
+      "page": "Page {{page}} sur {{totalPages}}"
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "all": "Tous",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "back": "Retour",
+    "actions": "Actions",
+    "confirm": "Confirmer",
+    "language": "Langue"
+  }
+}

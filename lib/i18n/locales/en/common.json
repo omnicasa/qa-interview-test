@@ -1,0 +1,126 @@
+{
+  "app": {
+    "name": "Omnicasa",
+    "tagline": "Property Management System"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "properties": "Properties",
+    "contacts": "Contacts",
+    "tasks": "Tasks",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "totalProperties": "Total Properties",
+    "forSale": "For Sale",
+    "forRent": "For Rent",
+    "recentlySold": "Recently Sold",
+    "quickActions": "Quick Actions",
+    "addProperty": "Add Property",
+    "viewAll": "View All Properties",
+    "recentProperties": "Recent Properties"
+  },
+  "property": {
+    "title": "Properties",
+    "addNew": "Add Property",
+    "editProperty": "Edit Property",
+    "propertyDetails": "Property Details",
+    "backToList": "Back to list",
+    "search": "Search properties...",
+    "noResults": "No properties found",
+    "reference": "Reference",
+    "propertyTitle": "Title",
+    "price": "Price",
+    "priceOnRequest": "Price on request",
+    "city": "City",
+    "address": "Address",
+    "postalCode": "Postal Code",
+    "rooms": "Rooms",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "area": "Area",
+    "landArea": "Land Area",
+    "yearBuilt": "Year Built",
+    "epcScore": "EPC Score",
+    "agent": "Agent",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "description": "Description",
+    "imageUrl": "Image URL",
+    "type": "Type",
+    "status": {
+      "label": "Status",
+      "active": "Active",
+      "sold": "Sold",
+      "option": "Option",
+      "rented": "Rented",
+      "withdrawn": "Withdrawn"
+    },
+    "purpose": {
+      "label": "Purpose",
+      "sale": "For Sale",
+      "rent": "For Rent"
+    },
+    "propertyType": {
+      "label": "Property Type",
+      "house": "House",
+      "apartment": "Apartment",
+      "land": "Land",
+      "commercial": "Commercial",
+      "garage": "Garage"
+    },
+    "filters": {
+      "allStatuses": "All Statuses",
+      "allTypes": "All Types",
+      "allPurposes": "All Purposes",
+      "priceMin": "Min Price",
+      "priceMax": "Max Price",
+      "clearAll": "Clear Filters",
+      "activeFilters": "Active Filters"
+    },
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save Property",
+      "cancel": "Cancel",
+      "saving": "Saving..."
+    },
+    "delete": {
+      "title": "Delete Property",
+      "message": "Are you sure you want to delete \"{{title}}\"? This action cannot be undone.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "form": {
+      "createTitle": "Create New Property",
+      "editTitle": "Edit Property",
+      "requiredField": "This field is required",
+      "invalidPrice": "Price must be a valid number",
+      "saveSuccess": "Property saved successfully",
+      "saveError": "Failed to save property",
+      "deleteSuccess": "Property deleted successfully"
+    },
+    "pagination": {
+      "showing": "Showing {{from}}-{{to}} of {{total}}",
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page {{page}} of {{totalPages}}"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "all": "All",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "back": "Back",
+    "actions": "Actions",
+    "confirm": "Confirm",
+    "language": "Language"
+  }
+}

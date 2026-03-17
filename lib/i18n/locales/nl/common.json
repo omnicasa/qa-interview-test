@@ -1,0 +1,126 @@
+{
+  "app": {
+    "name": "Omnicasa",
+    "tagline": "Vastgoedbeheer Systeem"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "properties": "Eigendommen",
+    "contacts": "Contacten",
+    "tasks": "Taken",
+    "settings": "Instellingen"
+  },
+  "dashboard": {
+    "welcome": "Welkom terug",
+    "totalProperties": "Totaal Eigendommen",
+    "forSale": "Te Koop",
+    "forRent": "Te Huur",
+    "recentlySold": "Recent Verkocht",
+    "quickActions": "Snelle Acties",
+    "addProperty": "Eigendom Toevoegen",
+    "viewAll": "Alle Eigendommen Bekijken",
+    "recentProperties": "Recente Eigendommen"
+  },
+  "property": {
+    "title": "Eigendommen",
+    "addNew": "Eigendom Toevoegen",
+    "editProperty": "Eigendom Bewerken",
+    "propertyDetails": "Eigendom Details",
+    "backToList": "Terug naar lijst",
+    "search": "Zoek eigendommen...",
+    "noResults": "Geen eigendommen gevonden",
+    "reference": "Referentie",
+    "propertyTitle": "Titel",
+    "price": "Prijs",
+    "priceOnRequest": "Prijs op aanvraag",
+    "city": "Stad",
+    "address": "Adres",
+    "postalCode": "Postcode",
+    "rooms": "Kamers",
+    "bedrooms": "Slaapkamers",
+    "bathrooms": "Badkamers",
+    "area": "Oppervlakte",
+    "landArea": "Grondoppervlakte",
+    "yearBuilt": "Bouwjaar",
+    "epcScore": "EPC Score",
+    "agent": "Makelaar",
+    "createdAt": "Aangemaakt",
+    "updatedAt": "Bijgewerkt",
+    "description": "Beschrijving",
+    "imageUrl": "Afbeelding URL",
+    "type": "Type",
+    "status": {
+      "label": "Status",
+      "active": "Actief",
+      "sold": "Verkocht",
+      "option": "Optie",
+      "rented": "Verhuurd",
+      "withdrawn": "Ingetrokken"
+    },
+    "purpose": {
+      "label": "Doel",
+      "sale": "Te Koop",
+      "rent": "Te Huur"
+    },
+    "propertyType": {
+      "label": "Type Eigendom",
+      "house": "Huis",
+      "apartment": "Appartement",
+      "land": "Grond",
+      "commercial": "Commercieel",
+      "garage": "Garage"
+    },
+    "filters": {
+      "allStatuses": "Alle Statussen",
+      "allTypes": "Alle Types",
+      "allPurposes": "Alle Doelen",
+      "priceMin": "Min Prijs",
+      "priceMax": "Max Prijs",
+      "clearAll": "Filters Wissen",
+      "activeFilters": "Actieve Filters"
+    },
+    "actions": {
+      "view": "Bekijken",
+      "edit": "Bewerken",
+      "delete": "Verwijderen",
+      "save": "Eigendom Opslaan",
+      "cancel": "Annuleren",
+      "saving": "Opslaan..."
+    },
+    "delete": {
+      "title": "Eigendom Verwijderen",
+      "message": "Weet u zeker dat u \"{{title}}\" wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.",
+      "confirm": "Verwijderen",
+      "cancel": "Annuleren"
+    },
+    "form": {
+      "createTitle": "Nieuw Eigendom Aanmaken",
+      "editTitle": "Eigendom Bewerken",
+      "requiredField": "Dit veld is verplicht",
+      "invalidPrice": "Prijs moet een geldig getal zijn",
+      "saveSuccess": "Eigendom succesvol opgeslagen",
+      "saveError": "Eigendom opslaan mislukt",
+      "deleteSuccess": "Eigendom succesvol verwijderd"
+    },
+    "pagination": {
+      "showing": "Toont {{from}}-{{to}} van {{total}}",
+      "previous": "Vorige",
+      "next": "Volgende",
+      "page": "Pagina {{page}} van {{totalPages}}"
+    }
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Er is iets misgegaan",
+    "all": "Alle",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "view": "Bekijken",
+    "back": "Terug",
+    "actions": "Acties",
+    "confirm": "Bevestigen",
+    "language": "Taal"
+  }
+}
